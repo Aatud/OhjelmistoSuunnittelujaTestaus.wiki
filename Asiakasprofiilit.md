@@ -1,29 +1,18 @@
-## Persoona esimerkit:
-
-Osan profiilihahmoista määritteli [Juha Hautanen](https://www.linkedin.com/in/juhahautanen)
-Kiitoksia! 
-
-Näitä hahmo esimerkkejä voidaan käyttää palvelumäärittelyssä/suunnittelun tukena.
-
-
-
 # Persoona 1
 
 ![](https://openclipart.org/image/300px/svg_to_png/219445/Young.png&disposition=attachment)
 
-  * Jarno Purnu
-  * Jarno on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Jarno harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Jarmolla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+  * Kilo Puntti
+  * Puntti on 22 vuotias opiskelija. 
+  *  Puntti on JAMKin opiskelija ja suorittaa opinnäytetyötä. Puntti harrastaa ahkerasti punttitreenejä.
+Hän asuu Jyväskylässä kerrostalossa yksiössä kolmen kirpun kanssa. 
 
   * Arvo: Uskalikot, vaikuttajat
 
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Asiakas
 
 ### Välineet ja vehkeet:
 
