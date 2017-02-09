@@ -46,13 +46,13 @@
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+
 
 ## Asiakaspolku (Customer Journey)
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
@@ -73,7 +73,7 @@
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
@@ -82,6 +82,11 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
+| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
 | REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
@@ -96,27 +101,27 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Verkkoliikenteen tulee olla salattua | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | Opiskelija ja arvioijat kirjautuvat palveluun luotettavan tahon kautta | Mikä osa-alue | Kuka vastaa | 
 
 
 ### Suorituskyky (Performance)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Sivu latautuu alle 4 sekuntiin | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | arviointityökalu toimii jouhevasti alle 500 käyttäjän samanaikaisella käytöllä | Mikä osa-alue | Kuka vastaa | 
 
 
 ### Muut (Other)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Arviointityökalu on miellyttävän näköinen | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | Arviointikriteerit on selvästi nähtävissä ja luettavissa | Mikä osa-alue | Kuka vastaa |
+| REQ001 | Arviointityökalun käyttö pitää olla helppoa | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | Arvoasteikon valitseminen on helppoa | Mikä osa-alue | Kuka vastaa |
+| REQ001 | Yhdellä sivulla on näkyvissä vain yksi arvioitava aihe | Mikä osa-alue | Kuka vastaa | 
 
  
 ## Palvelu MockUp-prototyyppi
