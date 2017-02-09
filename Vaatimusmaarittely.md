@@ -62,7 +62,7 @@
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | VM001 | Arviointityökalun käyttö pitää olla helppoa | Mikä osa-alue | Kuka vastaa | 
-| VM002 |  | Mikä osa-alue | Kuka vastaa | 
+| VM002 | Arviointikriiterit tulee nähdä | Mikä osa-alue | Kuka vastaa | 
 | VM003 |  | Mikä osa-alue | Kuka vastaa | 
 | VM004 |  | Mikä osa-alue | Kuka vastaa | 
 | VM005 |  | Mikä osa-alue | Kuka vastaa | 
@@ -92,54 +92,33 @@
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 
-
-### Suorituskyky? (Performance)
-
-
+### Tietoturva (Security)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-
-### Luotettavuus?
+| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 
+### Suorituskyky (Performance)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 
-### Tietoturva?
-
-
+### Muut (Other)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
+| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
+| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
-### Käytettävyys
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
-
+ 
 ## Palvelu MockUp-prototyyppi
 
 
