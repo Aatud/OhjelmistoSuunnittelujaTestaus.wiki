@@ -73,3 +73,22 @@ Mahdollinen tuleva asiakas, Vertainen, käyttäjä.
 ### Välineet ja vehkeet:
 
 Laaja valikoima eri välineitä.
+
+# Kalle Koulutusvastaava
+
+![]()
+
+* Kalle on 40 vuotias Koulutusvastaava
+* Kokenut opettaja ja saanut vastuun jostain suuntautumislinjasta
+
+* Arvo: Auktoriteetti, vaikuttaja
+
+
+
+### Ryhmä/segmentti:
+
+Mahdollinen tuleva asiakas, Vertainen, käyttäjä.
+
+### Välineet ja vehkeet:
+
+Laaja valikoima eri välineitä.
