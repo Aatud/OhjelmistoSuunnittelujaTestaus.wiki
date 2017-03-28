@@ -1,15 +1,15 @@
-#TTOS0100 Kurssin harjoitustyö HT0
+TTOS0100 Kurssin harjoitustyö HT0
 
-##Tämä on harjoitustyön etusivu
+Tämä on harjoitustyön etusivu
 
-###XXXX-palvelun vaatimusmäärittely
+# Sähköisen opinnäytetyön arviointityökalun vaatimusmäärittely
 
 ![Kisu](https://static.carthrottle.com/workspace/uploads/comments/2015/07/25-random-cat-behaviors-finall-55b9073dd15fc.jpg)
 
-Tiedot
+## Tiedot
 
-Nimimerkki
+* Slack & Github: aatud
 
-Versionumero X.Y.Z
+* Versionumero 0.8
 
 Linkki [vaatimusmäärittelyyn](Vaatimusmaarittely)
