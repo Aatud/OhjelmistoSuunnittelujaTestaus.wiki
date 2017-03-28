@@ -84,7 +84,7 @@ Laaja valikoima eri välineitä.
 
 ### Ryhmä/segmentti:
 
-Mahdollinen tuleva asiakas.
+Mahdollinen asiakas.
 
 ### Välineet ja vehkeet:
 
