@@ -43,7 +43,7 @@ Opiskelijatunnus: H9550
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-
+![Sidosryhmäkuva](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/blob/master/Stakeholder_map.png?raw=true)
 
 
 
