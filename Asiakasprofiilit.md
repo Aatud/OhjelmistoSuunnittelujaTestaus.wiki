@@ -20,17 +20,15 @@ Koulussa Matilla on käytössä JAMK:n tarjoamat opetustilat ja työasemat. Koto
 
 ![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNsQiiMcMBDRb_pKJtae_DfLdAcAkeJ1HkTTb1RN41YOPFT_Jc)
 
-  * Walle on 36-vuotias opettaja JAMK:ssa.
+  * Walle on 36-vuotias opettaja JAMKissa.
   * Arvostelija ja opinnäytetyön 1. ohjaaja 
   * Arvo: Vaikuttaja
 
 ### Ryhmä/segmentti:
-
-Mahdollinen käyttäjä
-
-
+Mahdollinen asiakas.
 
 ### Välineet ja vehkeet:
+JAMKin resurrit ja muut välineet.
 
  
 
@@ -74,21 +72,20 @@ Mahdollinen tuleva asiakas, Vertainen, käyttäjä.
 
 Laaja valikoima eri välineitä.
 
-# Kalle Koulutusvastaava
+# Koulutusvastaava Kouvo
 
 ![]()
 
-* Kalle on 40 vuotias Koulutusvastaava
+* Kouvo on 40 vuotias ja toimii Koulutusvastaavana
 * Kokenut opettaja ja saanut vastuun jostain suuntautumislinjasta
+* Toimii opinnäytetyön arvioijana
 
 * Arvo: Auktoriteetti, vaikuttaja
 
-
-
 ### Ryhmä/segmentti:
 
-Mahdollinen tuleva asiakas, Vertainen, käyttäjä.
+Mahdollinen tuleva asiakas.
 
 ### Välineet ja vehkeet:
 
-Laaja valikoima eri välineitä.
+Paljon JAMKin resursseja käytössä.
