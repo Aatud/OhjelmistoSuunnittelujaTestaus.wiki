@@ -56,7 +56,7 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
 | REQ001 | Vaatimus? |
 | REQ002 | Vaatimus? |
@@ -72,25 +72,25 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Arviointityökalu on miellyttävän näköinen | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Arviointikriteerit on selvästi nähtävissä ja luettavissa | Mikä osa-alue | Kuka vastaa |
-| REQ001 | Arviointityökalun käyttö pitää olla helppoa | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Arvoasanan valitseminen on helppoa | Mikä osa-alue | Kuka vastaa |
-| REQ001 | Yhdellä sivulla on näkyvissä vain yksi arvioitava aihe | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Arviointityökalu on miellyttävän näköinen |
+| REQ002 | Arviointikriteerit on selvästi nähtävissä ja luettavissa |
+| REQ001 | Arviointityökalun käyttö pitää olla helppoa |
+| REQ002 | Arvoasanan valitseminen on helppoa |
+| REQ001 | Yhdellä sivulla on näkyvissä vain yksi arvioitava aihe |
 
 ### Tietoturva (Security)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Verkkoliikenteen tulee olla salattua | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Opiskelija ja arvioijat kirjautuvat palveluun luotettavan tahon kautta | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Verkkoliikenteen tulee olla salattua | 
+| REQ002 | Opiskelija ja arvioijat kirjautuvat palveluun luotettavan tahon kautta | 
 
 
 ### Suorituskyky (Performance)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
 | REQ001 | Sivu latautuu alle 4 sekuntiin |
 | REQ002 | arviointityökalu toimii jouhevasti alle 500 käyttäjän samanaikaisella käytöllä |
