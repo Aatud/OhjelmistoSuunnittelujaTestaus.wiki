@@ -26,11 +26,12 @@
 
 ### Vaatimusmäärittelytyön tilaaja
 
-
+Kyberturvallisuuslinjan koulutusvastaava Karo Saharinen.
 
 ### Vaatimusmäärittelyn toimittaja
 
-
+Nimi: Aatu Muukka 
+Opiskelijatunnus: H9550
 
 ## Asiakastarina
 
