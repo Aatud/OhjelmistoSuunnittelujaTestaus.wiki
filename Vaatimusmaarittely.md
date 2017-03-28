@@ -50,51 +50,35 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 ## Asiakaspolku (Customer Journey)
 
 
-
-
-
-
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| VM001 | Arviointityökalun käyttö pitää olla helppoa | Mikä osa-alue | Kuka vastaa | 
-| VM002 | Arviointikriiterit tulee nähdä | Mikä osa-alue | Kuka vastaa | 
-| VM003 |  | Mikä osa-alue | Kuka vastaa | 
-| VM004 |  | Mikä osa-alue | Kuka vastaa | 
-| VM005 |  | Mikä osa-alue | Kuka vastaa | 
-
-
-
 ## Yleiset käyttötapaukset (General Use Cases)
-
-
-
-
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Vaatimus? |
+| REQ002 | Vaatimus? |
+| REQ003 | Vaatimus? |
+| REQ004 | Vaatimus? |
+| REQ005 | Vaatimus? |
+| REQ006 | Vaatimus? | 
+| REQ007 | Vaatimus? |
+| REQ008 | Vaatimus? |
+| REQ009 | Vaatimus? |
+| REQ010 | Vaatimus? |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| REQ001 | Arviointityökalu on miellyttävän näköinen | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | Arviointikriteerit on selvästi nähtävissä ja luettavissa | Mikä osa-alue | Kuka vastaa |
+| REQ001 | Arviointityökalun käyttö pitää olla helppoa | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | Arvoasanan valitseminen on helppoa | Mikä osa-alue | Kuka vastaa |
+| REQ001 | Yhdellä sivulla on näkyvissä vain yksi arvioitava aihe | Mikä osa-alue | Kuka vastaa | 
 
 ### Tietoturva (Security)
 
@@ -108,25 +92,11 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Sivu latautuu alle 4 sekuntiin | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | arviointityökalu toimii jouhevasti alle 500 käyttäjän samanaikaisella käytöllä | Mikä osa-alue | Kuka vastaa | 
-
-
-### Muut (Other)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Arviointityökalu on miellyttävän näköinen | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Arviointikriteerit on selvästi nähtävissä ja luettavissa | Mikä osa-alue | Kuka vastaa |
-| REQ001 | Arviointityökalun käyttö pitää olla helppoa | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Arvoasanan valitseminen on helppoa | Mikä osa-alue | Kuka vastaa |
-| REQ001 | Yhdellä sivulla on näkyvissä vain yksi arvioitava aihe | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Sivu latautuu alle 4 sekuntiin |
+| REQ002 | arviointityökalu toimii jouhevasti alle 500 käyttäjän samanaikaisella käytöllä |
 
  
 ## Palvelu MockUp-prototyyppi
-
-
-
 
 ![]()
 
@@ -155,27 +125,4 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-
-
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
-
-### Dokumentit, standardit ja lähteet
-
-
-
-*Lähteet*
-
-| ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
 
