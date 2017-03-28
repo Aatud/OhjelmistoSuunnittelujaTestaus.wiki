@@ -1,11 +1,10 @@
-# Persoona 1
+# Opiskelija Matti
 
 ![](http://www.how-to-draw-funny-cartoons.com/image-files/how-to-draw-a-person-005.jpg)
 
-  * Kilo Puntti
-  * Puntti on 22 vuotias opiskelija. 
-  *  Puntti on JAMKin opiskelija ja suorittaa opinnäytetyötä. Puntti harrastaa ahkerasti punttitreenejä.
-Hän asuu Jyväskylässä kerrostalossa yksiössä kolmen kirpun kanssa. 
+  * Matti on 25 vuotias insinööriopiskelija. 
+  *  Matti on JAMKin opiskelija ja suorittaa parhailaan opinnäytetyötä. Hän harrastaa ahkerasti postimerkkien keräilyä ja samoilua. Matti asuu Jyväskylässä kerrostalossa omassa yksiössään koiransa rullin kanssa.
+  * Arvo: Asiakas. 
 
 ### Ryhmä/segmentti:
 
@@ -13,21 +12,17 @@ Asiakas
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Koulussa Matilla on käytössä JAMK:n tarjoamat opetustilat ja työasemat. Kotona Matilla on paljon viihde-elektroniikkaa ja muut vimpaimet. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
 
 
 
-# Persoona 2
+# Opettaja Walle
 
 ![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNsQiiMcMBDRb_pKJtae_DfLdAcAkeJ1HkTTb1RN41YOPFT_Jc)
 
-## Persoona
-
-  * Kim don dum
-  * Kim on 36-vuotias opettaja. Hän on alanvaihtaja, sillä hän on aikaisemmalta ammatiltaan artesaani, 
-mutta alan töitä on ollut todella vaikea saada. Toisaalta vuodet ovat vierähtäneet lasten kanssa kotona, mutta nyt kun nuorinkin on koulussa, on aika miettiä omaa ammatillista tulevaisuutta. Kim asuu Petäjävedellä omakotitalossa. Hän harrastaa omavarasitaloutta ja pitää eettisyyttä merkittävänä tekijänä. 
-
-  * Arvo: Avoin etsijä
+  * Walle on 36-vuotias opettaja JAMK:ssa.
+  * Arvostelija ja opinnäytetyön 1. ohjaaja 
+  * Arvo: Vaikuttaja
 
 ### Ryhmä/segmentti:
 
@@ -37,56 +32,44 @@ Mahdollinen käyttäjä
 
 ### Välineet ja vehkeet:
 
-Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpeen mukaan. 
+ 
 
 
 
 
-# Persoona 3
+# Yrittäjä Jyri
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1kX-59C3E8hyHOb5crRwc1WXtvMCrEsZyW8jVuQkys0w3JI-Q)
 
-### Persoona
-
-Simo Selin
-
-(OKM, ELY-keskus, KS-Liitto,…)
-Hän on 55 vuotias valtiotieteen maisteri. Hän toimii erityisasiantuntijan tms. tehtävissä ja raportoi Valvirialle turvallisuus/hygienia tarkastuksista. Simo asuu kaupungissa. Hän hölkkää ja käy vaimon kanssa joskus konserteissa. Hän on aktiivinen eläinoikeusaktiivi. Valtion aluehallinnon ja hallinnon muutos on suuri kiinnostuksen kohde. 
-
-Simolla on rotukoira Aasian hirvikoira Kalle, ja kääpiösnautseri Köntsä 
-
-### Arvot  
-
-Konservatiivinen, mutta kiinnostunut teknologiasta
+* Jyri on 42 vuotias oman yrityksensä johtaja.
+* Hänellä on loistava aihe opinnäytetyksi ja on ottanut yhteyttä Mattiin sen tekijäksi.
+* Opinnäytetyön tilaaja ja arvioitsija.
 
 ### Ryhmä/segmentti:
 
-Viranomainen
+Tilaaja. 
 
 ### Välineet ja vehkeet:
 
-Käytössä yleensä kannettava tietokone (PC)
+Yrityksen resurssit on kattavat.
 
-# Persoona 4
+# Opiskelija Suvi
 
 ![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWBT_J3wNN2_2hPI2MUgG6B6sy60rvRhBQxRRQY1KoeQ42J55G)
 
 ### Persoona
+* Suvi on 24 vuotias insinööriopiskelija
+* Suvi on myös Matin kaveri ja toimii hänen opinnäytetyön vertaisarvioijana.
+* Hänellä on vielä vuosi opiskeltavaa enen kuin opinnäytetyö tulee ajankohtaiseksi aiheeksi. Toimii kuitenkin vertaisarvioijana ystävälleen tämän pyynnöstä.
 
-Matias Moilanen
-
-Matias on vuoden 2014 abiturientti Hän kirjoitti M:n paperit Lyseosta, minkä
-jälkeen hän meni töihin. Hän on ollut vuokrafirman listoilla ja
-tehnyt erilaisia hanttihommia. Matiaksella harrastaa eksoottisiä eläimiä varaani ja hämähäkki kuuluvat kalustoon.
-Arvo: uskalikko
+* Arvo: Vertainen
 
 
 
 ### Ryhmä/segmentti:
 
-Mahdollinen PetCapsule-asiakas
+Mahdollinen tuleva asiakas, Vertainen, käyttäjä.
 
 ### Välineet ja vehkeet:
 
-Vehkeet kunnossa!
-
+Laaja valikoima eri välineitä.
