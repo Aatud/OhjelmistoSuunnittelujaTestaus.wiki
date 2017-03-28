@@ -74,7 +74,7 @@ Laaja valikoima eri välineitä.
 
 # Koulutusvastaava Kouvo
 
-![]()
+![](http://www.how-to-draw-funny-cartoons.com/image-files/cartoon-teacher-008.jpg)
 
 * Kouvo on 40 vuotias ja toimii Koulutusvastaavana
 * Kokenut opettaja ja saanut vastuun jostain suuntautumislinjasta
