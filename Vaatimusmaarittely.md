@@ -98,7 +98,7 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
  
 ## Palvelu MockUp-prototyyppi
 
-![]()
+![Linkki Prototyyppiin](https://ninjamock.com/s/13RZJ)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
