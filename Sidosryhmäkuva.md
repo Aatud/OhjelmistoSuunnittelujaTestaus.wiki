@@ -1,1 +1,1 @@
-![](https://i.imgur.com/Aw1xHbw.png)
+![](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/blob/master/Stakeholder_map.png?raw=true)
