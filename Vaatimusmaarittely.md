@@ -39,7 +39,12 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-[Profiilikuvaukset](Asiakasprofiilit)
+[Matti Vänskä](Asiakasprofiilit#mattivänskä)
+[Matti Vänskä](Asiakasprofiilit#mattivänskä)
+[Matti Vänskä](Asiakasprofiilit#mattivänskä)
+[Matti Vänskä](Asiakasprofiilit#mattivänskä)
+[Matti Vänskä](Asiakasprofiilit#mattivänskä)
+[Matti Vänskä](Asiakasprofiilit#mattivänskä)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
