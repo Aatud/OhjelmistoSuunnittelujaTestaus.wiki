@@ -58,7 +58,7 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-
+![Yleinen käyttötapaus](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/blob/master/K%C3%A4ytt%C3%B6tapaus.png?raw=true)
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
