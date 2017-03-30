@@ -87,7 +87,7 @@ Laaja valikoima eri välineitä.
 
 ### Persoona
 * Pekka on 31 vuotias pahansuopa.
-* Pekkaa kiinnostaa vain toisten ihmisten häiritseminen ja pahantekeminen. Hän ei myöskään usko digitaaliseen mailmaan ja täten toimii "haktivistina" erinäisä palveluita vastaan.
+* Pekkaa kiinnostaa vain toisten ihmisten häiritseminen ja heille pahan tekeminen. Hän ei myöskään usko digitaaliseen mailmaan ja täten toimii "haktivistina" erinäisä palveluita vastaan.
 
 ### Ryhmä/segmentti:
 
