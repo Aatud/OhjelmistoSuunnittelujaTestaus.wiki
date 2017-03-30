@@ -57,17 +57,17 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|
-| REQ001 | Vaatimus? |
-| REQ002 | Vaatimus? |
-| REQ003 | Vaatimus? |
-| REQ004 | Vaatimus? |
-| REQ005 | Vaatimus? |
-| REQ006 | Vaatimus? | 
-| REQ007 | Vaatimus? |
-| REQ008 | Vaatimus? |
-| REQ009 | Vaatimus? |
-| REQ010 | Vaatimus? |
+|:-:|:-:|:-:|
+| REQ001 |Arviointityökalun käyttö tulee olla ohjeistettu selvästi. | Toiminnallinen |
+| REQ002 |Asiakas voi syöttää työnsä palveluun .pdf tai .doc muodossa. | Toiminnallinen |
+| REQ003 |Opiskelija näkee ainostaan oman itsearvionsa. | Toiminnallinen |
+| REQ004 |Opinnäytetyötä ei voi nähdä muut kuin arvioijat, kun se on arviointi vaiheessa. | Toiminnallinen |
+| REQ005 |Ohjaavat opettajat näkevät ainostaan kaikkien antamat arviot | Toiminnallinen |
+| REQ006 |Henkilö/arvioija joka on kirjautumisjärjestelmän ulkopuolinen voidaan kutsua työn arviointiin henkilökohtaisen linkin kautta. | Toiminnallinen |
+| REQ007 |Arvostelukysymykset tulee esittää yksitellen ja selvästi. | Toiminnallinen |
+| REQ008 |Arvosteluasteikko on esitetty kysymyksen alapuolella asteikolla 1-5. | Toiminnallinen |
+| REQ009 |Arvosteluasteikosta täytyy olla valittuna yksi vaihtoehto, kunnes voi siirtyä seuraavaan kohtaan. | Toiminnallinen |
+| REQ010 |Arvosteluasteikosta ei voi valita useampaa vaihtoehtoa. | Toiminnallinen |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
