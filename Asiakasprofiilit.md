@@ -8,7 +8,7 @@
 
 ### Ryhmä/segmentti:
 * Opiskelija
-Asiakas
+* Asiakas
 
 ### Välineet ja vehkeet:
 
@@ -20,8 +20,8 @@ Koulussa Matilla on käytössä JAMK:n tarjoamat opetustilat ja työasemat. Koto
 
 ![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNsQiiMcMBDRb_pKJtae_DfLdAcAkeJ1HkTTb1RN41YOPFT_Jc)
 ## Persoona
-  * Vesa on 36-vuotias opettaja JAMKissa.
-  * 
+  * Vesa on 36-vuotias tietotekniikan opettaja JAMKissa.
+  * Vesa on aina tykännyt opettaa muita ihmisiä ja hän elää omaa unelmaansa JAMKin opettajana. Hänellä on ajoneuvonaan vanha ja luotettava Toyota Corolla. 
 
 ### Ryhmä/segmentti:
 * Ohjaaja
