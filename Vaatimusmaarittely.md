@@ -60,40 +60,40 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 |:-:|:-:|:-:|
 | REQ001 |Arviointityökalun käyttö tulee olla ohjeistettu selvästi. | Toiminnallinen |
 | REQ002 |Asiakas voi syöttää työnsä palveluun .pdf tai .doc muodossa. | Toiminnallinen |
-| REQ003 |Opiskelija näkee ainostaan oman itsearvionsa. | Toiminnallinen |
+| REQ003 |Opiskelija näkee ainostaan oman itsearvionsa, jos arviointi on kesken. | Toiminnallinen |
 | REQ004 |Opinnäytetyötä ei voi nähdä muut kuin arvioijat, kun se on arviointi vaiheessa. | Toiminnallinen |
 | REQ005 |Ohjaavat opettajat näkevät ainostaan kaikkien antamat arviot | Toiminnallinen |
-| REQ006 |Henkilö/arvioija joka on kirjautumisjärjestelmän ulkopuolinen voidaan kutsua työn arviointiin henkilökohtaisen linkin kautta. | Toiminnallinen |
+| REQ006 |Henkilö/arvioija(Tilaaja) joka on kirjautumisjärjestelmän ulkopuollella voidaan kutsua työn arviointiin henkilökohtaisen linkin kautta. | Toiminnallinen |
 | REQ007 |Arvostelukysymykset tulee esittää yksitellen ja selvästi. | Toiminnallinen |
 | REQ008 |Arvosteluasteikko on esitetty kysymyksen alapuolella asteikolla 1-5. | Toiminnallinen |
-| REQ009 |Arvosteluasteikosta täytyy olla valittuna yksi vaihtoehto, kunnes voi siirtyä seuraavaan kohtaan. | Toiminnallinen |
-| REQ010 |Arvosteluasteikosta ei voi valita useampaa vaihtoehtoa. | Toiminnallinen |
+| REQ009 |Arvosteluasteikosta täytyy olla valittuna yksi vaihtoehto, kunnes voi edetä. | Toiminnallinen |
+| REQ010 |Arvosteluasteikosta ei voi valita kuin yhden vaihtoehdon. | Toiminnallinen |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-| Id | Vaatimuksen kuvaus |
-|:-:|:-:|
-| REQ001 | Arviointityökalu on miellyttävän näköinen |
-| REQ002 | Arviointikriteerit on selvästi nähtävissä ja luettavissa |
-| REQ001 | Arviointityökalun käyttö pitää olla helppoa |
-| REQ002 | Arvoasanan valitseminen on helppoa |
-| REQ001 | Yhdellä sivulla on näkyvissä vain yksi arvioitava aihe |
+| Id | Vaatimuksen kuvaus |Kategoria|
+|:-:|:-:|:-:|
+| REQ001 | Arviointityökalu on miellyttävän näköinen |Ei-toiminnallinen|
+| REQ002 | Arviointikriteerit on selvästi nähtävissä ja luettavissa |Ei-toiminnallinen|
+| REQ001 | Arviointityökalun käyttö pitää olla helppoa |Ei-toiminnallinen|
+| REQ002 | Arvoasanan valitseminen on helppoa |Ei-toiminnallinen|
+| REQ001 | Arviointityökalun tulee olla myös englanniksi |Ei-toiminnallinen|
 
 ### Tietoturva (Security)
 
-| Id | Vaatimuksen kuvaus |
-|:-:|:-:|
-| REQ001 | Verkkoliikenteen tulee olla salattua | 
-| REQ002 | Opiskelija ja arvioijat kirjautuvat palveluun luotettavan tahon kautta | 
+| Id | Vaatimuksen kuvaus |Kategoria|
+|:-:|:-:|:-:|
+| REQ001 | Verkkoliikenteen tulee olla salattua, vähintään HTTPS. | Tietoturva|
+| REQ002 | Opiskelija ja arvioijat kirjautuvat palveluun JAMKin tunnusten kautta tai kutsulinkin avulla. | Tietoturva|
 
 
 ### Suorituskyky (Performance)
 
-| Id | Vaatimuksen kuvaus |
-|:-:|:-:|
-| REQ001 | Sivu latautuu alle 4 sekuntiin |
-| REQ002 | arviointityökalu toimii jouhevasti alle 500 käyttäjän samanaikaisella käytöllä |
+| Id | Vaatimuksen kuvaus |Kategoria|
+|:-:|:-:|:-:|
+| REQ001 | Sivu latautuu alle 4 sekuntiin |Suorituskyky|
+| REQ002 | Arviointityökalu toimii jouhevasti alle 500 käyttäjän samanaikaisella käytöllä |Suorituskyky|
 
  
 ## Palvelu MockUp-prototyyppi
