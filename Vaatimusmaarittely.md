@@ -58,9 +58,8 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-[Käyttötapaus 1.]()
-[Käyttötapaus 2.]()
-[Käyttötapaus 3.]()
+[Käyttötapaus 1.]()    
+[Käyttötapaus 2.]()    
 ![Yleinen käyttötapaus](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/blob/master/K%C3%A4ytt%C3%B6tapaus.png?raw=true)
 
 ## Touchpoint
