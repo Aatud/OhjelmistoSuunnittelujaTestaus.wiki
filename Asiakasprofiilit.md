@@ -1,13 +1,13 @@
-# Opiskelija Matti
+# Matti Vänskä
 
 ![](http://www.how-to-draw-funny-cartoons.com/image-files/how-to-draw-a-person-005.jpg)
 
+## Persoona
   * Matti on 25 vuotias insinööriopiskelija. 
-  *  Matti on JAMKin opiskelija ja suorittaa parhailaan opinnäytetyötä. Hän harrastaa ahkerasti postimerkkien keräilyä ja samoilua. Matti asuu Jyväskylässä kerrostalossa omassa yksiössään koiransa rullin kanssa.
-  * Arvo: Asiakas. 
+  * Matti on JAMKin opiskelija ja suorittaa parhailaan opinnäytetyötä. Hän harrastaa ahkerasti postimerkkien keräilyä ja samoilua. Matti asuu Jyväskylässä kerrostalossa omassa yksiössään koiransa rullin kanssa.
 
 ### Ryhmä/segmentti:
-
+* Opiskelija
 Asiakas
 
 ### Välineet ja vehkeet:
@@ -16,23 +16,38 @@ Koulussa Matilla on käytössä JAMK:n tarjoamat opetustilat ja työasemat. Koto
 
 
 
-# Opettaja Walle
+# Vesa Koivu
 
 ![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNsQiiMcMBDRb_pKJtae_DfLdAcAkeJ1HkTTb1RN41YOPFT_Jc)
-
-  * Walle on 36-vuotias opettaja JAMKissa.
-  * Arvostelija ja opinnäytetyön 1. ohjaaja 
-  * Arvo: Vaikuttaja
+## Persoona
+  * Vesa on 36-vuotias opettaja JAMKissa.
+  * 
 
 ### Ryhmä/segmentti:
-Mahdollinen asiakas.
+* Ohjaaja
+* Arvioija
 
 ### Välineet ja vehkeet:
 JAMKin resurrit ja muut välineet.
 
- 
 
+# Esa Kujanen
 
+![](http://www.how-to-draw-funny-cartoons.com/image-files/cartoon-teacher-008.jpg)
+## Persoona
+* Esa on 40 vuotias ja toimii Koulutusvastaavana
+* Kokenut opettaja ja saanut vastuun jostain suuntautumislinjasta
+* Toimii opinnäytetyön arvioijana
+
+* Arvo: Auktoriteetti, vaikuttaja
+
+### Ryhmä/segmentti:
+* Ohjaaja
+* Arvioija
+
+### Välineet ja vehkeet:
+
+Paljon JAMKin resursseja käytössä.
 
 
 # Yrittäjä Jyri
@@ -41,15 +56,14 @@ JAMKin resurrit ja muut välineet.
 
 * Jyri on 42 vuotias oman yrityksensä johtaja.
 * Hänellä on loistava aihe opinnäytetyksi ja on ottanut yhteyttä Mattiin sen tekijäksi.
-* Opinnäytetyön tilaaja ja arvioitsija.
 
 ### Ryhmä/segmentti:
-
-Tilaaja. 
+* Arvioija
+* Tilaaja 
 
 ### Välineet ja vehkeet:
 
-Yrityksen resurssit on kattavat.
+Hänen yrityksensä resurssit ovat kattavat.
 
 # Opiskelija Suvi
 
@@ -57,35 +71,15 @@ Yrityksen resurssit on kattavat.
 
 ### Persoona
 * Suvi on 24 vuotias insinööriopiskelija
-* Suvi on myös Matin kaveri ja toimii hänen opinnäytetyön vertaisarvioijana.
-* Hänellä on vielä vuosi opiskeltavaa enen kuin opinnäytetyö tulee ajankohtaiseksi aiheeksi. Toimii kuitenkin vertaisarvioijana ystävälleen tämän pyynnöstä.
-
-* Arvo: Vertainen
-
-
+* Suvi on lähtenyt opiskelemaan tietotekniikkaa, koska hän haluaa valmistaa oman some alustan. Hän on myös erittäin kova somen käyttäjä.
 
 ### Ryhmä/segmentti:
 
-Mahdollinen tuleva asiakas, Vertainen, käyttäjä.
+* Vertainen
+* Arvioija
+* Opiskelija
 
 ### Välineet ja vehkeet:
 
 Laaja valikoima eri välineitä.
 
-# Koulutusvastaava Kouvo
-
-![](http://www.how-to-draw-funny-cartoons.com/image-files/cartoon-teacher-008.jpg)
-
-* Kouvo on 40 vuotias ja toimii Koulutusvastaavana
-* Kokenut opettaja ja saanut vastuun jostain suuntautumislinjasta
-* Toimii opinnäytetyön arvioijana
-
-* Arvo: Auktoriteetti, vaikuttaja
-
-### Ryhmä/segmentti:
-
-Mahdollinen asiakas.
-
-### Välineet ja vehkeet:
-
-Paljon JAMKin resursseja käytössä.
