@@ -1,1 +1,1 @@
-![](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/blob/master/Stakeholder_map.png?raw=true)
+![](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/blob/master/Sidosryhmäkuva.png?raw=true)
