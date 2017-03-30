@@ -39,12 +39,12 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-[Matti Vänskä](Asiakasprofiilit#matti-vänskä)     
-[Vesa Koivu](Asiakasprofiilit#vesa-koivu)     
-[Esa Kujanen](Asiakasprofiilit#esa-kujanen)   
-[Jyri Gates](Asiakasprofiilit#jyri-gates)     
-[Suvi Mannel](Asiakasprofiilit#suvi-mannel)    
-[Pekka Musta](Asiakasprofiilit#pekka-musta)    
+[Pääasiakas: Matti Vänskä](Asiakasprofiilit#matti-vänskä)     
+[Ohjaaja: Vesa Koivu](Asiakasprofiilit#vesa-koivu)     
+[Ohjaaja: Esa Kujanen](Asiakasprofiilit#esa-kujanen)   
+[Tilaaja: Jyri Gates](Asiakasprofiilit#jyri-gates)     
+[Vertainen: Suvi Mannel](Asiakasprofiilit#suvi-mannel)    
+[Uhka: Pekka Musta](Asiakasprofiilit#pekka-musta)    
 
 ## Sidosryhmäkuva (Stakeholder map)
 
