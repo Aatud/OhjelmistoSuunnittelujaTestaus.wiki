@@ -48,12 +48,13 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-![Sidosryhmäkuva](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/blob/master/Sidosryhmäkuva.png?raw=true)
+[Sidosryhmäkuva](Sidosryhmäkuva)
 
 
 
 ## Asiakaspolku (Customer Journey)
 
+[Linkki Asiakaspolkuun](Asiakaspolku)
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
