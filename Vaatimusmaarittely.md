@@ -35,7 +35,7 @@ Opiskelijatunnus: H9550
 
 ## Asiakastarina
 
-Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen tilaajalta Jyri. Matti on mielestään saanut työnsä sellaiseen vaiheeseen, että se on valmis arvioitavaksi. Tällöin Matti kirjautuu palveluun ja syöttää opinnäytetyönsä palveluun ja jää odottamaan arvosanaa. Matti saakin ilmoituksen sähköpostiinsa että työssä on vielä kohtia joita pitää hieman korjata. Matti kirjautuu uudestaan palveluun josta hän näkee mitkä kohdat ovat korjausta vailla. Kun korjaukset on tehty Matti lähettää palvelun kautta uuden version arvioitavaksi. Opinnnäytetyö menee tälläkertaa läpi ja Matti saa siitä ilmoituksen sähköpostiinsa, sekä näkee arvosanan palvelun kautta.
+Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen tilaajalta Jyri. Matti on mielestään saanut työnsä sellaiseen vaiheeseen, että se on valmis arvioitavaksi. Tällöin Matti kirjautuu palveluun ja syöttää opinnäytetyönsä palveluun ja jää odottamaan arvosanaa. 1. Ohjaaja Vesa ja 2. Ohjaaja Esa saavat ilmoituksen sähköpostiinsa saapuneesta työstä, joka on vailla arviota. Ennen kuin kyseinen työ nostetaan viralliseen arviointitilaan ohjaajat Vesa ja Esa toteavat että työssä on vielä hieman puutteita ja lähettävät sen korjattavaksi Matille. Matti saakin ilmoituksen sähköpostiinsa että työssä on vielä kohtia joita pitää hieman korjata. Matti kirjautuu uudestaan palveluun, josta hän näkee mitkä kohdat ovat korjausta vailla. Kun korjaukset on tehty Matti lähettää palvelun kautta uuden version arvioitavaksi. Opinnnäytetyö menee tälläkertaa läpi ja se nostetaan arvioitavaksi. Matti voi nyt tehdä työstään itsearvion sekä muut arvioitsijat kuten ohjaajat Vesa ja Esa, sekä vertaisarvioija Suvi ja työn tilaaja Jyri arvioivat työn. Kun työ on arvioitu Matti saa siitä ilmoituksen sähköpostiinsa, sekä näkee opinnäytetyönsä arvosanan palvelun kautta.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
@@ -62,12 +62,13 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 | REQ002 |Asiakas voi syöttää työnsä palveluun .pdf tai .doc muodossa. | Toiminnallinen |
 | REQ003 |Opiskelija näkee ainostaan oman itsearvionsa, jos arviointi on kesken. | Toiminnallinen |
 | REQ004 |Opinnäytetyötä ei voi nähdä muut kuin arvioijat, kun se on arviointi vaiheessa. | Toiminnallinen |
-| REQ005 |Ohjaavat opettajat näkevät ainostaan kaikkien antamat arviot | Toiminnallinen |
-| REQ006 |Henkilö/arvioija(Tilaaja) joka on kirjautumisjärjestelmän ulkopuollella voidaan kutsua työn arviointiin henkilökohtaisen linkin kautta. | Toiminnallinen |
+| REQ005 |Ohjaavat opettajat näkevät ainostaan kaikkien antamat arviot arviointi vaiheessa. | Toiminnallinen |
+| REQ006 |Henkilö/arvioija (usein tilaaja) joka on kirjautumisjärjestelmän ulkopuollella voidaan kutsua työn arviointiin henkilökohtaisen linkin kautta. | Toiminnallinen |
 | REQ007 |Arvostelukysymykset tulee esittää yksitellen ja selvästi. | Toiminnallinen |
 | REQ008 |Arvosteluasteikko on esitetty kysymyksen alapuolella asteikolla 1-5. | Toiminnallinen |
-| REQ009 |Arvosteluasteikosta täytyy olla valittuna yksi vaihtoehto, kunnes voi edetä. | Toiminnallinen |
+| REQ009 |Arvosteluasteikosta täytyy olla valittuna yksi vaihtoehto. | Toiminnallinen |
 | REQ010 |Arvosteluasteikosta ei voi valita kuin yhden vaihtoehdon. | Toiminnallinen |
+| REQ011 |1. Ohjaaja voi nostaa työn arviointiin tai palauttaa sen korjattavaksi | Toiminnallinen |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
