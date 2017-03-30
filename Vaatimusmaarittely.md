@@ -4,9 +4,9 @@
 ## Sisällysluettelo
 
 * [Asiakastarina](#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset](Asiakasprofiilit)
-* [Sidosryhmäkuva](Sidosryhmäkuva)
-* [Asiakaspolku](Asiakaspolku)
+* [Sidosryhmät ja profiilikuvaukset](#sidosryhmät-ja-profiilikuvaukset)
+* [Sidosryhmäkuva](#sidosryhmä)
+* [Asiakaspolku](#asiakaspolku)
 * [Yleinen käyttötapaus]()
 * [Touchpoint](#touchpoint)
 * [Yleiset toiminnalliset vaatimukset]()
@@ -65,7 +65,7 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 
 ## Touchpoint
 
-![touchoint](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/blob/master/Touchpoint.png?raw=true)
+![touchpoint](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/blob/master/Touchpoint.png?raw=true)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
