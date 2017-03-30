@@ -64,7 +64,8 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 
 ## Touchpoint
 
-![touchoint]()
+![touchoint](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/blob/master/Touchpoint.png?raw=true)
+
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
