@@ -35,11 +35,8 @@ JAMKin resurrit ja muut välineet.
 
 ![](http://www.how-to-draw-funny-cartoons.com/image-files/cartoon-teacher-008.jpg)
 ## Persoona
-* Esa on 40 vuotias ja toimii Koulutusvastaavana
-* Kokenut opettaja ja saanut vastuun jostain suuntautumislinjasta
-* Toimii opinnäytetyön arvioijana
-
-* Arvo: Auktoriteetti, vaikuttaja
+* Esa on 40 vuotias opettaja JAMKissa
+* Työskennellyt JAMKin palveluksissa jo 20-vuotta. Esa on kokenut opettaja ja saavuttanut unelmansa koulutusvastaavana. Harrastaa golfia ja meditointia.
 
 ### Ryhmä/segmentti:
 * Ohjaaja
@@ -50,12 +47,13 @@ JAMKin resurrit ja muut välineet.
 Paljon JAMKin resursseja käytössä.
 
 
-# Yrittäjä Jyri
+# Jyri Gates
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1kX-59C3E8hyHOb5crRwc1WXtvMCrEsZyW8jVuQkys0w3JI-Q)
 
+## Persoona
 * Jyri on 42 vuotias oman yrityksensä johtaja.
-* Hänellä on loistava aihe opinnäytetyksi ja on ottanut yhteyttä Mattiin sen tekijäksi.
+* Jyrin yritys on yksi maailman TOP-5 sovelluskehityksen yrityksistä. Hänellä on loistava aihe opinnäytetyksi ja on ottanut yhteyttä Mattiin sen tekijäksi.
 
 ### Ryhmä/segmentti:
 * Arvioija
@@ -63,9 +61,9 @@ Paljon JAMKin resursseja käytössä.
 
 ### Välineet ja vehkeet:
 
-Hänen yrityksensä resurssit ovat kattavat.
+Hänen yrityksensä resurssit ovat erittäin laajat ja kattavat.
 
-# Opiskelija Suvi
+# Suvi Mannel
 
 ![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWBT_J3wNN2_2hPI2MUgG6B6sy60rvRhBQxRRQY1KoeQ42J55G)
 
@@ -82,4 +80,21 @@ Hänen yrityksensä resurssit ovat kattavat.
 ### Välineet ja vehkeet:
 
 Laaja valikoima eri välineitä.
+
+# Pekka Musta
+
+![](http://home.nbl.fi/~nbl2417/kikapo/Sarjakuvat/thumbs/Musta%20Pekka%20(disney).jpg)
+
+### Persoona
+* Pekka on 31 vuotias pahansuopa.
+* Pekkaa kiinnostaa vain toisten ihmisten häiritseminen ja pahantekeminen. Hän ei myöskään usko digitaaliseen mailmaan ja täten toimii "haktivistina" erinäisä palveluita vastaan.
+
+### Ryhmä/segmentti:
+
+* Uhka
+
+### Välineet ja vehkeet:
+
+Erilaisia työkaluja palveluihin tunkeutumiseen ja omat botti verkostot.
+
 
