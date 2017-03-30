@@ -56,7 +56,7 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
-| Id | Vaatimuksen kuvaus |
+| Id | Vaatimuksen kuvaus |Kategoria|
 |:-:|:-:|:-:|
 | REQ001 |Arviointityökalun käyttö tulee olla ohjeistettu selvästi. | Toiminnallinen |
 | REQ002 |Asiakas voi syöttää työnsä palveluun .pdf tai .doc muodossa. | Toiminnallinen |
