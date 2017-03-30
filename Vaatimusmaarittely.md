@@ -3,17 +3,17 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina](#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset](#Sidosryhmät-(Stakeholders)-ja-profiilikuvaukset-(Profile descriptions))
-* [Sidosryhmäkuva](#sidosryhmä)
-* [Asiakaspolku](#asiakaspolku)
-* [Yleinen käyttötapaus]()
-* [Touchpoint](#touchpoint)
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Testaus ja laadunvarmistus]()
+* [Asiakastarina](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/wiki/Vaatimusmaarittely#asiakastarina)
+* [Sidosryhmät ja profiilikuvaukset](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/wiki/Vaatimusmaarittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
+* [Sidosryhmäkuva](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/wiki/Vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
+* [Asiakaspolku](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/wiki/Vaatimusmaarittely#asiakaspolku-customer-journey)
+* [Yleinen käyttötapaus](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/wiki/Vaatimusmaarittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
+* [Touchpoint](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/wiki/Vaatimusmaarittely#touchpoint)
+* [Yleiset toiminnalliset vaatimukset](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/wiki/Vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
+* [Yleiset ei-toiminnalliset vaatimukset](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/wiki/Vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
+* [Palvelu MockUp](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/wiki/Vaatimusmaarittely#palvelu-mockup-prototyyppi)
+* [Tärkeimmät ominaisuudet](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/wiki/Vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
+* [Testaus ja laadunvarmistus](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/wiki/Vaatimusmaarittely#testauksen-vaatimukset-testing-requirements)
 * [Lähteet]()
 
 ## Johdatus
