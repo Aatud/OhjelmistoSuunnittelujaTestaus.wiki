@@ -1,36 +1,53 @@
-# Kirjautuminen palveluun
-Asiakas kirjautuu palveluun omilla JAMKin tunnuksillaan. Poikkeuksena työn tilaaja, jolla ei oletettavasti ole tunnuksia JAMKissa ja täten hänet kutsutaan lähettämälle hänelle linkki.
+# Työn lisääminen palveluun
+
+Oppilas, eli pääasiakas lataa työn palveluun sen hyväksyttämiseksi ohjaajilla, sekä arviointia varten.
+
 ## Kuva
 
+![]()
+
 ## Prototyyppi
-[Etusivu]()
+
+[Lisää työ]()
 
 ## Tiedot
 
 * **Laatija:** Aatu Muukka
 * **Päiväys:** 1.4.2017
-* **Prosessi:** Kirjautuminen
+* **Prosessi:** Työn lisääminen palveluun
 * **Versio:** 1.0.0
 
 ## Käyttäjäroolit
 
-* Opiskelija: Oikeus kirjautua järjestelmään JAMKin tunnuksilla.
-* Ohjaaja 1: Oikeus kirjautua järjestelmään JAMKin tunnuksilla.
-* Ohjaaja 2: Oikeus kirjautua järjestelmään JAMKin tunnuksilla.
-* Tilaaja: Oikeus kirjautua järjestelmään JAMKin tunnuksilla jos on. Oikeus kirjautua kutsulinkin kautta.
-* Vertainen: Oikeus kirjautua järjestelmään JAMKin tunnuksilla.
+* Opiskelija: Oikeus lisätä opinnäytetyö palveluun.
+* Ohjaaja 1: Oikeus hyväksyä työ ja aloittaa arviointi tai korjauttaa.
+* Ohjaaja 2: Oikeus hyväksyä työ ja aloittaa arviointi tai korjauttaa.
+* Tilaaja: Ei toimenpiteitä.
+* Vertainen: Ei toimenpiteitä.
 
 ## Esitiedot/Ehdot
 
-* Palvelun käyttäjällä tulee olla vaaditut tunnukset kirjautuakseen palveluun tai hänet on täytynyt kutsua pääasiakas kutsulinkin avulla.
+* Opiskelijan on pitänyt kirjautua palveluun.
+* Opiskelijalla täytyy olla tiedossa opinnäytetyönsä ohjaajat.
+* Opiskelijan täytyy lisätä opinnäytetyön ohjaajat ennen työn lähettämistä.
+* Opiskelija on sitä mieltä, että työ on tarpeeksi hyvä arvioitavaksi.
+
+## Käyttötapauksen kuvaus
+* 1. Opiskelija kirjautuu palveluun.
+* 2. Opiskelija valitsee työn lisäys sivun.
+* 3. Opiskelija lisää ohjaajat työhön.
+* 4. Opiskelija valitsee dokumentin, joka lähetetään.
+* 5. Ohjaajat saavat ilmoituksen uudesta työstä ja hyväksyvät sen tai määräävät sen korjattavaksi.
 
 ## Poikkeukset
-* P1: Järjestelmä ilmoittaa käyttäjälle vääristä kirjautumistiedoista.
-* P2: Palvelun järjestelmä on huollossa.
-* P3: Palvelu on alhaalla.
+
+* P1: Järjestelmä ilmoittaa, jos ohjaajaa ei löydy tietokannasta.
+* P2: Opiskelija ei tiedä ohjaajiaan.
+* P3: Lähetettävä työ ei ole .pdf tai .doc muodossa.
+* P4: Ohjaaja ei hyväksy työtä, jolloin se palautuu korjattavaksi ja pudotetaan järjestelmästä
 
 ## Lopputulos
-Käyttäjä on kirjautunut onnistuneesti palveluun tunnuksilla tai kutsulinkin avulla.
+Oppilas on lisännyt molemmat ohjaajat ja lähettänyt valmiin työn järjestelmään oikeassa muodossa, jonka ohjaajat ovat hyväksyneet ja se on siirtynyt arvioitavaksi.
 
 ## Käyttötiheys
 Päivittäin.
