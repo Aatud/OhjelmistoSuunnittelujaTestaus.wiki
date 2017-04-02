@@ -81,10 +81,10 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 | REQ005 |Ohjaavat opettajat näkevät ainostaan kaikkien antamat arviot arviointi vaiheessa. | Toiminnallinen |
 | REQ006 |Henkilö/arvioija (usein tilaaja) joka on kirjautumisjärjestelmän ulkopuollella voidaan kutsua työn arviointiin henkilökohtaisen linkin kautta. | Toiminnallinen |
 | REQ007 |Arvostelukysymykset tulee esittää yksitellen ja selvästi. | Toiminnallinen |
-| REQ008 |Arvosteluasteikko on esitetty kysymyksen alapuolella asteikolla 1-5. | Toiminnallinen |
+| REQ008 |Arvosteluasteikko on esitetty kysymyksen alapuolella asteikolla 0-5. | Toiminnallinen |
 | REQ009 |Arvosteluasteikosta täytyy olla valittuna yksi vaihtoehto. | Toiminnallinen |
 | REQ010 |Arvosteluasteikosta ei voi valita kuin yhden vaihtoehdon. | Toiminnallinen |
-| REQ011 |1. Ohjaaja voi nostaa työn arviointiin tai palauttaa sen korjattavaksi | Toiminnallinen |
+| REQ011 |Ohjaajat voivat nostaa työn arviointiin tai palauttaa sen korjattavaksi | Toiminnallinen |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -121,11 +121,11 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 
-| Ominaisuus | Prioriteetti | Muuta |
-| :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| Ominaisuus | Prioriteetti |
+| :-: | :-: |
+| [Ominaisuus 1 Työn lähettäminen](Ominaisuus-1-työn-Lähettäminen) | | 
+| [Ominaisuus 2 Arvioitsijoiden kutsuminen](Ominausuus-2-Arvioitsijoiden-kutsuminen) | | 
+| [Ominaisuus 3 Arviointi](Ominaisuus-3-Arviointi) | | 
 
 # Testauksen vaatimukset (Testing requirements)
 
