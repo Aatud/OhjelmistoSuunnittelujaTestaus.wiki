@@ -14,7 +14,7 @@
 * [Palvelu MockUp](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/wiki/Vaatimusmaarittely#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/wiki/Vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
 * [Testaus ja laadunvarmistus](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/wiki/Vaatimusmaarittely#testauksen-vaatimukset-testing-requirements)
-* [Lähteet]()
+* [Lähteet](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/wiki/Vaatimusmaarittely#l%C3%A4hteet)
 
 ## Johdatus
 
