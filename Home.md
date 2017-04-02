@@ -10,6 +10,6 @@ Tämä on harjoitustyön etusivu
 
 * Slack & Github: aatud
 
-* Versionumero 0.8
+* Versionumero 1.0.0
 
 * Linkki [vaatimusmäärittelyyn](Vaatimusmaarittely)
