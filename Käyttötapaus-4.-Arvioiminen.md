@@ -1,7 +1,7 @@
 # Arvioiminen
 Käyttäjä arvioi työn jokaisen kysymyksen osalta ja lopussa tarkistaa vastauksensa ja lähettää ne.
 ## Kuva
-
+![](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/blob/master/Arvioiminen.png?raw=true)
 ## Prototyyppi
 [Arviointi](https://ninjamock.com/s/Z6NVL) - sivu 13 "Arviointi"
 
