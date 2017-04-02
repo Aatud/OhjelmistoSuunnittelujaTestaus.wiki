@@ -8,7 +8,7 @@ Oppilas, eli pääasiakas lataa työn palveluun sen hyväksyttämiseksi ohjaajil
 
 ## Prototyyppi
 
-[Lisää työ]()
+[Lisää työ](https://ninjamock.com/s/Z6NVL)
 
 ## Tiedot
 
