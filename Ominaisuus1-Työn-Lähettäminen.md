@@ -27,6 +27,7 @@ Opiskelija haluaa että palveluun kirjautuminen onnistuu JAMKin tunnuksilla ja o
 |:-:|:-:|:-:|
 |REQE001|Arviointityökalu on miellyttävän näköinen|Ei-toiminnallinen|
 |REQE003|Arviointityökalun käyttö pitää olla helppoa|Ei-toiminnallinen|
+|REQE005|Arviointityökalun tulee olla myös englanniksi|Ei-toiminnallinen|
 |REQT001|Verkkoliikenteen tulee olla salattua|Tietoturva|
 |REQT002|Opiskelijat ja arvioijat kirjautuvat palveluun JAMKin tunnusten avulla tai kutsulinkin kautta|Tietoturva|
 
