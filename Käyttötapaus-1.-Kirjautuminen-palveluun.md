@@ -1,7 +1,7 @@
 # Kirjautuminen palveluun
 Asiakas kirjautuu palveluun omilla JAMKin tunnuksillaan. Poikkeuksena työn tilaaja, jolla ei oletettavasti ole tunnuksia JAMKissa ja täten hänet kutsutaan lähettämälle hänelle linkki.
 ## Kuva
-
+![](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/blob/master/Kirjautuminen.png?raw=true)
 ## Prototyyppi
 [Etusivu](https://ninjamock.com/s/Z6NVL)
 
