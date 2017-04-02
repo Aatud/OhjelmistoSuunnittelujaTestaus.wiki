@@ -134,7 +134,7 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:|
 | [TREQ001](Testi-1.-Kirjautuminen) | Kirjautuminen |
-| [TREQ002](Testi-2.-Työn lisääminen) | Työn lisääminen |
+| [TREQ002](Testi-2.-Työn-lisääminen) | Työn lisääminen |
 | [TREQ003](Testi-3.-Kutsut) | Arvioitsijoiden kutsuminen |
 | [TREQ004](Testi-4.-Arvio) | Arviointi |
 | [TREQ005](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/wiki/Vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements) | REQ003: Opiskelija näkee ainoastaan oman itsearvionsa, jos arviointi on kesken |
