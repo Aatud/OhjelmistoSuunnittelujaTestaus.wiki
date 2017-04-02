@@ -3,7 +3,7 @@ Asiakas kirjautuu palveluun omilla JAMKin tunnuksillaan. Poikkeuksena työn tila
 ## Kuva
 
 ## Prototyyppi
-[Etusivu]()
+[Etusivu](https://ninjamock.com/s/Z6NVL)
 
 ## Tiedot
 
