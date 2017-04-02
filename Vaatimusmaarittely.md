@@ -137,5 +137,5 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 | [TREQ002](Testi-2.-Työn-lisääminen) | Työn lisääminen |
 | [TREQ003](Testi-3.-Kutsut) | Arvioitsijoiden kutsuminen |
 | [TREQ004](Testi-4.-Arvio) | Arviointi |
-| [TREQ005](Testi 5.-REQ003) | REQ003: Opiskelija näkee ainoastaan oman itsearvionsa, jos arviointi on kesken |
+| [TREQ005](Testi-5.-REQ003) | REQ003: Opiskelija näkee ainoastaan oman itsearvionsa, jos arviointi on kesken |
 
