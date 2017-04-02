@@ -26,6 +26,14 @@ Opiskelija kutsuu vertaisen ja tilaajan arvioimaan opinnäytetyön.
 * Oppilas on lähettänyt työnsä palveluun, jonka ohjaajat ovat hyväksyneet.
 * Oppilas tietää tilaajan sähköpostiosoitteen ja vertaisen opiskelijatunnuksen.
 
+## Käyttötapauksen kuvaus
+
+* 1 Oppilas kirjautuu palveluun työn hyväksymis ilmoituksen jälkeen
+* 2 Oppilas siirtyy kohtaan "Kutsu arvioijat"
+* 3 Oppilas lisää Tilaajan kohdalle työn tilaajan sähköpöstin
+* 4 Oppilas lisää Vertainen kohdan kenttään vertaisen opiskelijatunnuksen
+* 5 Oppilas varmistaa ja lähettää kutsut 
+
 ## Poikkeukset
 * P1: Järjestelmä ilmoittaa jos opiskelijatunnusta ei löydy tietokannasta.
 * P2: Järjestelmä ilmoittaa jos sähköpostiosoite ei ole oikeassa muodossa.
