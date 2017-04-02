@@ -10,6 +10,9 @@ Opinnäytetyön lähettäjä pääsee kutsumaan vertaisarvioijan ja tilaajan arv
 
 ### Mahdolliset käyttäjätarinat
 
+* Tilaaja ei halua tehdä uusia tunnuksia mihinkään instituutioon. Toteutus kutsulinkin avulla on hänelle mieluisa.
+* Oppilas haluaa että oman työnsä arvioitsijat saadaan kutsuttua helposti ja kätevästi ilman turhia viivästyksiä.
+
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät
 
 [Linkki prototyyppiin](https://ninjamock.com/s/Z6NVL) - Katso sivu 9 "Työ hyväksytty" eteenpäin.
@@ -25,6 +28,7 @@ Opinnäytetyön lähettäjä pääsee kutsumaan vertaisarvioijan ja tilaajan arv
 |:-:|:-:|:-:|
 |REQE001|Arviointityökalu on miellyttävän näköinen|Ei-toiminnallinen|
 |REQE003|Arviointityökalun käyttö pitää olla helppoa|Ei-toiminnallinen|
+|REQE005|Arviointityökalun tulee olla myös englanniksi|Ei-toiminnallinen|
 |REQT001|Verkkoliikenteen tulee olla salattua|Tietoturva|
 |REQT002|Opiskelijat ja arvioijat kirjautuvat palveluun JAMKin tunnusten avulla tai kutsulinkin kautta|Tietoturva|
 
