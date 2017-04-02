@@ -139,3 +139,10 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 | [TREQ004](Testi-4.-Arvio) | Arviointi |
 | [TREQ005](Testi-5.-REQ003) | REQ003: Opiskelija näkee ainoastaan oman itsearvionsa, jos arviointi on kesken |
 
+# Lähteet
+
+| ID | Lähde | Kuvaus | Linkki | 
+|:-:|:-:|:-:|:-:| 
+| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
+- | 
+| - | -  | - | 
