@@ -1,9 +1,9 @@
-# Kirjautuminen palveluun
-Asiakas kirjautuu palveluun omilla JAMKin tunnuksillaan. Poikkeuksena työn tilaaja, jolla ei oletettavasti ole tunnuksia JAMKissa ja täten hänet kutsutaan lähettämälle hänelle linkki.
+# Arvioitsijoiden kutsuminen
+Opiskelija kutsuu vertaisen ja tilaajan arvioimaan opinnäytetyön.
 ## Kuva
 
 ## Prototyyppi
-[Etusivu]()
+[Arvioitsijoiden kutsuminen]()
 
 ## Tiedot
 
@@ -24,15 +24,16 @@ Asiakas kirjautuu palveluun omilla JAMKin tunnuksillaan. Poikkeuksena työn tila
 
 * Oppilaan on täytynyt kirjautua palveluun.
 * Oppilas on lähettänyt työnsä palveluun, jonka ohjaajat ovat hyväksyneet.
-* 
+* Oppilas tietää tilaajan sähköpostiosoitteen ja vertaisen opiskelijatunnuksen.
 
 ## Poikkeukset
-* P1: Järjestelmä ilmoittaa käyttäjälle vääristä kirjautumistiedoista.
-* P2: Palvelun järjestelmä on huollossa.
-* P3: Palvelu on alhaalla.
+* P1: Järjestelmä ilmoittaa jos opiskelijatunnusta ei löydy tietokannasta.
+* P2: Järjestelmä ilmoittaa jos sähköpostiosoite ei ole oikeassa muodossa.
+* P3: Järjestelmä ilmoittaa jos kutsujen lähettäminen epäonnistuu.
 
 ## Lopputulos
-Käyttäjä on kirjautunut onnistuneesti palveluun tunnuksilla tai kutsulinkin avulla.
+
+Oppilas on onnistuneesti lähettänyt kutsut vertaiselle ja tilaajalle.
 
 ## Käyttötiheys
 Päivittäin.
