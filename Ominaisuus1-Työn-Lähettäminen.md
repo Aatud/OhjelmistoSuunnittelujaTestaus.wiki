@@ -4,7 +4,7 @@ Kun opiskelija on mielestään saanut opinnäytetyönsä versioon 1.0 hän lisä
 
 ### Tärkeimmät ominaisuuteen liittyvät käyttötapaukset
 
-[Käyttötapaus 1. - Kirjautuminen palveluun](Käyttötapaus-1.-Kirjautuminen-palveluun)
+[Käyttötapaus 1. - Kirjautuminen palveluun](Käyttötapaus-1.-Kirjautuminen-palveluun)      
 [Käyttötapaus 2. - Työn lisäys palveluun](Käyttötapaus-2.-Työn-lisäys-palveluun)
 
 ### Mahdolliset käyttäjätarinat
@@ -18,6 +18,26 @@ Opiskelija haluaa että palveluun kirjautuminen onnistuu JAMKin tunnuksilla ja o
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 |Id|Vaatimuksen kuvaus|Kategoria|
 |:-:|:-:|:-:|
+|REQ001|Arviointityökalun käyttö tulee olla ohjeistettu selvästi.|Toiminnallinen|
+|REQ002|Asiakas voi syöttää työnsä palveluun .pdf tai .doc muodossa|Toiminnallinen|
+|REQ011|Ohjaajat voivat hyväksyä työn tai palauttaa sen korjattavaksi|Toiminnallinen|
+
+### Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
+|Id|Vaatimuksen kuvaus|Kategoria|
+|:-:|:-:|:-:|
+|REQE001|Arviointityökalu on miellyttävän näköinen|Ei-toiminnallinen|
+|REQE003|Arviointityökalun käyttö pitää olla helppoa|Ei-toiminnallinen|
+|REQT001|Verkkoliikenteen tulee olla salattua|Tietoturva|
+|REQT002|Opiskelijat ja arvioijat kirjautuvat palveluun JAMKin tunnusten avulla tai kutsulinkin kautta|Tietoturva|
+
+### Ominaisuuteen liittyvät testitapaukset
+|Testi|Testin lähde|Kuka vastaa|
+|:-:|:-:|:-:|
 ||||
 ||||
 ||||
+
+### Aikataulu
+|Status||
+|:-:|:-:|
+|Hyväksytty|-|
