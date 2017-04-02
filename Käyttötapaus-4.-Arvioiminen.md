@@ -3,7 +3,7 @@ Käyttäjä arvioi työn jokaisen kysymyksen osalta ja lopussa tarkistaa vastauk
 ## Kuva
 
 ## Prototyyppi
-[Arviointi](https://ninjamock.com/s/Z6NVL)
+[Arviointi](https://ninjamock.com/s/Z6NVL) - sivu 13 "Arviointi"
 
 ## Tiedot
 
