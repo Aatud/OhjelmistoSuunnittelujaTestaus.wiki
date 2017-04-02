@@ -123,9 +123,9 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 
 | Ominaisuus | Prioriteetti |
 | :-: | :-: |
-| [Ominaisuus 1 Työn lähettäminen](Ominaisuus-1-työn-Lähettäminen) | | 
-| [Ominaisuus 2 Arvioitsijoiden kutsuminen](Ominausuus-2-Arvioitsijoiden-kutsuminen) | | 
-| [Ominaisuus 3 Arviointi](Ominaisuus-3-Arviointi) | | 
+| [Työn lähettäminen](Ominaisuus1-Työn-Lähettäminen) |1 | 
+| [Arvioitsijoiden kutsuminen](Ominaisuus2-Arvioitsijoiden-kutsuminen) |1| 
+| [Arviointi](Ominaisuus3-Arviointi) |1 | 
 
 # Testauksen vaatimukset (Testing requirements)
 
