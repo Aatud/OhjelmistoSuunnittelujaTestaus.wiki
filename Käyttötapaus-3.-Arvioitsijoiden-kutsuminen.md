@@ -3,7 +3,7 @@ Opiskelija kutsuu vertaisen ja tilaajan arvioimaan opinnäytetyön.
 ## Kuva
 
 ## Prototyyppi
-[Arvioitsijoiden kutsuminen]()
+[Arvioitsijoiden kutsuminen](https://ninjamock.com/s/Z6NVL)
 
 ## Tiedot
 
