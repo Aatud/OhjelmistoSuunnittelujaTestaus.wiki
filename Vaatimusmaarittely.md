@@ -62,7 +62,7 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 [Käyttötapaus 1. Kirjautuminen palveluun](Käyttötapaus-1.-Kirjautuminen-palveluun)    
 [Käyttötapaus 2. Työn lisäys palveluun](Käyttötapaus-2.-Työn-lisäys-palveluun)      
 [Käyttötapaus 3. Arvioitsijoiden kutsuminen](Käyttötapaus-3.-Arvioitsijoiden-kutsuminen)     
-[Käyttötapasu 4. Arvioiminen](Käyttötapasu-4.-Arvioiminen)         
+[Käyttötapaus 4. Arvioiminen](Käyttötapaus-4.-Arvioiminen)         
 ![Yleinen käyttötapaus](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/blob/master/K%C3%A4ytt%C3%B6tapaus.png?raw=true)
 
 ## Touchpoint
