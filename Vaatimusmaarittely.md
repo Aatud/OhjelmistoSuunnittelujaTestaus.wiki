@@ -84,33 +84,33 @@ Palvelun pääasiakas on opiskelija Matti. Hän on saanut opinnäytetyön aiheen
 | REQ008 |Arvosteluasteikko on esitetty kysymyksen alapuolella asteikolla 0-5. | Toiminnallinen |
 | REQ009 |Arvosteluasteikosta täytyy olla valittuna yksi vaihtoehto. | Toiminnallinen |
 | REQ010 |Arvosteluasteikosta ei voi valita kuin yhden vaihtoehdon. | Toiminnallinen |
-| REQ011 |Ohjaajat voivat nostaa työn arviointiin tai palauttaa sen korjattavaksi | Toiminnallinen |
+| REQ011 |Ohjaajat voivat hyväksyä työn tai palauttaa sen korjattavaksi | Toiminnallinen |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 | Id | Vaatimuksen kuvaus |Kategoria|
 |:-:|:-:|:-:|
-| REQ001 | Arviointityökalu on miellyttävän näköinen |Ei-toiminnallinen|
-| REQ002 | Arviointikriteerit on selvästi nähtävissä ja luettavissa |Ei-toiminnallinen|
-| REQ001 | Arviointityökalun käyttö pitää olla helppoa |Ei-toiminnallinen|
-| REQ002 | Arvoasanan valitseminen on helppoa |Ei-toiminnallinen|
-| REQ001 | Arviointityökalun tulee olla myös englanniksi |Ei-toiminnallinen|
+| REQE001 | Arviointityökalu on miellyttävän näköinen |Ei-toiminnallinen|
+| REQE002 | Arviointikriteerit on selvästi nähtävissä ja luettavissa |Ei-toiminnallinen|
+| REQE003 | Arviointityökalun käyttö pitää olla helppoa |Ei-toiminnallinen|
+| REQE004 | Arvoasanan valitseminen on helppoa |Ei-toiminnallinen|
+| REQE005 | Arviointityökalun tulee olla myös englanniksi |Ei-toiminnallinen|
 
 ### Tietoturva (Security)
 
 | Id | Vaatimuksen kuvaus |Kategoria|
 |:-:|:-:|:-:|
-| REQ001 | Verkkoliikenteen tulee olla salattua, vähintään HTTPS. | Tietoturva|
-| REQ002 | Opiskelija ja arvioijat kirjautuvat palveluun JAMKin tunnusten kautta tai kutsulinkin avulla. | Tietoturva|
+| REQS001 | Verkkoliikenteen tulee olla salattua. | Tietoturva|
+| REQS002 | Opiskelija ja arvioijat kirjautuvat palveluun JAMKin tunnusten kautta tai kutsulinkin avulla. | Tietoturva|
 
 
 ### Suorituskyky (Performance)
 
 | Id | Vaatimuksen kuvaus |Kategoria|
 |:-:|:-:|:-:|
-| REQ001 | Sivu latautuu alle 4 sekuntiin |Suorituskyky|
-| REQ002 | Arviointityökalu toimii jouhevasti alle 500 käyttäjän samanaikaisella käytöllä |Suorituskyky|
+| REQP001 | Sivu latautuu alle 4 sekuntiin |Suorituskyky|
+| REQP002 | Arviointityökalu toimii jouhevasti alle 500 käyttäjän samanaikaisella käytöllä |Suorituskyky|
 
  
 ## Palvelu MockUp-prototyyppi
