@@ -35,7 +35,6 @@ Tämä testi on suunniteltu [käyttötapaus 1. Kirjautuminen palveluun](Käyttö
 
 ### Huomioitava testin aikana
 
-esim
  * *Huomioi 1:* Kirjautuminen ei saa kestää pitempään kuin 5s
  * *Huomioi 2:* Kirjautuneen nimen tulee näkyä tervetuloviestissä, sekä kirjaudu ulos linkin vierellä.
 
