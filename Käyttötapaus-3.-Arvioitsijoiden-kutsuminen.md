@@ -1,7 +1,7 @@
 # Arvioitsijoiden kutsuminen
 Opiskelija kutsuu vertaisen ja tilaajan arvioimaan opinnäytetyön.
 ## Kuva
-
+![](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/blob/master/Arvioitsijoiden_kutsuminen.png?raw=true)
 ## Prototyyppi
 [Arvioitsijoiden kutsuminen](https://ninjamock.com/s/Z6NVL) - sivu 9 "Työ hyväksytty"
 
