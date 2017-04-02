@@ -4,7 +4,7 @@ Oppilas, eli pääasiakas lataa työn palveluun sen hyväksyttämiseksi ohjaajil
 
 ## Kuva
 
-![]()
+![](https://github.com/Aatud/OhjelmistoSuunnittelujaTestaus/blob/master/Ty%C3%B6n_lis%C3%A4ys_palveluun.png?raw=true)
 
 ## Prototyyppi
 
